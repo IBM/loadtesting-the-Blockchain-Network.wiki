@@ -69,5 +69,16 @@ This pattern is continuation of the Controlling flow of request to blockchain ne
 
 
 # Blog Post
+More and more developers are building blockchain applications. Business are innovating the way they operationalize their processes and are including Blockchain as part of those operations.  Think how car sales and leases are managed in the future, or how you may call your next Uber with Blockchain.  These applications are requiring networks that require more participants and assets to manage.  As most disciplined developers minds do – I am sure you are wondering how do we ensure that the network scales and supports the growing number without bringing the entire network down or to its heals.  Performance and scalability for production applications should be top of mind for any developer.  
 
-In progress
+There are a few areas developers need to consider and tweak as part of improving network performance:
+
+•	Network latency – how fast is data traveling in your network
+•	Size of the network – consider how many participants will engage
+•	Size of the transactions – how much data is held within each transaction 
+
+
+Developers have a choice in conducting performance test.  In this pattern, we show developers how to create a java program to run tests.  Alternatively, you can use a fairly new tool called PTE   (Performance Traffic Engine). It uses ses SDKs to interact with Hyperledger Fabric networks by sending requests to and receiving responses from one or more networks.  Currently, PTE only uses Hyperledger Fabric Client (HFC) Node SDK and will include other SDKs in the future.
+
+I can’t stress enough how important it is to stress the load of your network before launching it live to participants.  Take a ride with this pattern and take load off your mind when you launch your next Blockchain Networked application.
+
