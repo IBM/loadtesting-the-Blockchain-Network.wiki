@@ -73,9 +73,11 @@ More and more developers are building blockchain applications. Business are inno
 
 There are a few areas developers need to consider and tweak as part of improving network performance:
 
-•	Network latency – how fast is data traveling in your network
-•	Size of the network – consider how many participants will engage
-•	Size of the transactions – how much data is held within each transaction 
+* Network latency – how fast is data traveling in your network
+
+* Size of the network – consider how many participants will engage
+
+* Size of the transactions – how much data is held within each transaction 
 
 
 Developers have a choice in conducting performance test.  In this pattern, we show developers how to create a java program to run tests.  Alternatively, you can use a fairly new tool called PTE   (Performance Traffic Engine). It uses ses SDKs to interact with Hyperledger Fabric networks by sending requests to and receiving responses from one or more networks.  Currently, PTE only uses Hyperledger Fabric Client (HFC) Node SDK and will include other SDKs in the future.
