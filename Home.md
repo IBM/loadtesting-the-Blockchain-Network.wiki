@@ -14,7 +14,7 @@ Emerging Tech - Blockchain
 
 # Introduction
 
-Congrats! You have made it to the fifth in a series of journeys that teach you how to get up and get going creating a Blockchain application using Fabric-Node-SDK. Now that you know how to create and scale the network, you are ready to learn how to load test application blockchain application by submitting large number of enroll, invoke and query request and view the statistics of test by viewing the results in mongodb. Let's get started with testing our blockchain application.
+Congrats! You have made it to the fifth in a series of patterns that teach you how to get up and get going creating a Blockchain application using Fabric-Node-SDK. Now that you know how to create and scale the network, you are ready to learn how to load test your blockchain application by submitting large number of enroll, invoke and query requests and view the statistics of test by viewing the results in mongodb. Let's get started with testing our blockchain application.
 
 # Authors
 
